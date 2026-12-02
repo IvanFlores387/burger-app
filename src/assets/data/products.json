@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Clásica", "category": "hamburguesa", "price": 89, "emoji": "🍔", "description": "Carne de res 150 g, queso americano, lechuga, jitomate y salsa de la casa." },
+  { "id": 2, "name": "Doble Queso", "category": "hamburguesa", "price": 119, "emoji": "🍔", "description": "Doble carne, doble queso cheddar, pepinillos y cebolla caramelizada." },
+  { "id": 3, "name": "BBQ Bacon", "category": "hamburguesa", "price": 129, "emoji": "🥓", "description": "Carne de res, tocino crujiente, aros de cebolla y salsa BBQ." },
+  { "id": 4, "name": "Pollo Crispy", "category": "hamburguesa", "price": 109, "emoji": "🍗", "description": "Pechuga empanizada, mayonesa de chipotle, lechuga y jitomate." },
+  { "id": 5, "name": "Veggie", "category": "hamburguesa", "price": 99, "emoji": "🥬", "description": "Medallón de garbanzo, aguacate, germinado y aderezo de yogur." },
+  { "id": 6, "name": "Refresco", "category": "bebida", "price": 35, "emoji": "🥤", "description": "Refresco de cola, naranja o limón, 600 ml." },
+  { "id": 7, "name": "Limonada", "category": "bebida", "price": 40, "emoji": "🍋", "description": "Limonada natural o mineral, 500 ml." },
+  { "id": 8, "name": "Malteada", "category": "bebida", "price": 65, "emoji": "🥛", "description": "Vainilla, chocolate o fresa, 400 ml." },
+  { "id": 9, "name": "Agua", "category": "bebida", "price": 25, "emoji": "💧", "description": "Agua natural embotellada, 600 ml." },
+  { "id": 10, "name": "Papas Fritas", "category": "complemento", "price": 45, "emoji": "🍟", "description": "Porción de papas a la francesa con sal de mar." }
+]
